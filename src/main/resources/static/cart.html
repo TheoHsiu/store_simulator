@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Store Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+    <header class="topbar">
+        <div>
+            <h1>Your Cart</h1>
+            <p>Review, update, and manage items in your active cart.</p>
+        </div>
+        <a class="cart-link" href="/">
+            <span aria-hidden="true">&#8592;</span>
+            Groceries
+        </a>
+    </header>
+
+    <section class="card">
+        <div class="section-header">
+            <h2>Cart Actions</h2>
+            <button id="create-cart" type="button">Start New Cart</button>
+        </div>
+
+        <form id="add-to-cart-form" class="form-row">
+            <label>
+                Item
+                <select id="cart-item-id" required></select>
+            </label>
+            <label>
+                Quantity
+                <input id="cart-quantity" type="number" min="1" value="1" required>
+            </label>
+            <button type="submit">Add To Cart</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <div class="section-header">
+            <h2>Cart Items</h2>
+            <button id="refresh-cart" type="button">Refresh Cart</button>
+        </div>
+        <table>
+            <thead>
+            <tr>
+                <th>Item</th>
+                <th>Unit Price</th>
+                <th>Qty</th>
+                <th>Line Total</th>
+                <th></th>
+            </tr>
+            </thead>
+            <tbody id="cart-table-body"></tbody>
+        </table>
+        <p id="cart-total" class="total">Total: $0.00</p>
+    </section>
+
+    <p id="status" class="status"></p>
+</main>
+
+<script src="common.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

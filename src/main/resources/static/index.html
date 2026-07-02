@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+    <header class="topbar">
+        <div>
+            <h1>Grocery Store Simulator</h1>
+            <p>Browse groceries, search, and add items to your cart.</p>
+        </div>
+        <a class="cart-link" href="/cart.html">
+            <span aria-hidden="true">&#128722;</span>
+            Cart
+        </a>
+    </header>
+
+    <section class="card">
+        <div class="section-header">
+            <h2>Groceries</h2>
+            <button id="refresh-items" type="button">Refresh</button>
+        </div>
+        <form id="search-items-form" class="form-row">
+            <label>
+                Search
+                <input id="search-term" type="text" placeholder="Try: milk">
+            </label>
+            <button type="submit">Find</button>
+            <button id="clear-search" type="button">Clear</button>
+        </form>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Price</th>
+                <th></th>
+            </tr>
+            </thead>
+            <tbody id="items-table-body"></tbody>
+        </table>
+    </section>
+
+    <p id="status" class="status"></p>
+</main>
+<div id="toast" class="toast" aria-live="polite"></div>
+
+<script src="common.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
